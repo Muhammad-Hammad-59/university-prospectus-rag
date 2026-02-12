@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-chroma
+langchain-huggingface
+chromadb
+pypdf
+tiktoken
+sentence-transformers
+openai
